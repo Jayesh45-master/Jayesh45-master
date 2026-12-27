@@ -1,6 +1,6 @@
 # Jayesh Chaudhary
 
-**Full-stack and AI/ML developer** · Mumbai, India
+**Software and AI/ML developer** · Mumbai, India
 
 Third-year Information Technology student at Shree LR Tiwari College of Engineering, University of Mumbai (graduating May 2027). I build web, mobile and AI applications, with a focus on civic tech, agriculture, fintech and accessibility.
 
